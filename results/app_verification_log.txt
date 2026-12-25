@@ -1,0 +1,15 @@
+Verifying application export...
+
+PASS: All required columns present.
+PASS: Correct number of windows.
+PASS: All windows classified as Outer Race Fault.
+PASS: All selected feature values are finite.
+PASS: Correct window duration.
+PASS: Correct non-overlapping window spacing.
+
+Prediction distribution:
+predicted_class
+Outer Race Fault    50
+Name: count, dtype: int64
+
+All application export tests passed.

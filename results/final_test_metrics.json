@@ -1,0 +1,18 @@
+{
+    "model": "Linear SVM",
+    "feature_group": "Compact Invariant",
+    "number_of_features": 5,
+    "training_windows": 375,
+    "training_recordings": 9,
+    "test_windows": 150,
+    "test_recordings": 3,
+    "training_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "test_macro_precision": 1.0,
+    "test_macro_recall": 1.0,
+    "test_macro_f1": 1.0,
+    "recording_level_accuracy": 1.0,
+    "training_time_ms": 45.01979995984584,
+    "model_file_size_bytes": 3295,
+    "pipeline_ms_per_window": 1.8173240001002948
+}

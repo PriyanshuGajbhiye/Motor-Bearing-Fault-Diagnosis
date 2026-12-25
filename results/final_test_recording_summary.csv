@@ -1,0 +1,4 @@
+recording_id,actual_condition,predicted_condition,windows,window_accuracy,recording_correct,vote_share,pipeline_time_ms,feature_extraction_ms,classifier_prediction_ms
+inner_load3,Inner Race Fault,Inner Race Fault,50,1.0,True,1.0,93.14819995779544,91.24470001552254,1.1058999225497246
+normal_load3,Healthy,Healthy,50,1.0,True,1.0,90.34210001118481,88.73740001581609,1.075600041076541
+outer_load3,Outer Race Fault,Outer Race Fault,50,1.0,True,1.0,89.10830004606396,87.1781000168994,1.3139999937266111

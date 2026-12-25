@@ -1,0 +1,48 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Raw dataset
+*.mat
+data/raw/
+
+# Generated feature dataset
+data/processed/
+
+# Temporary development files
+*.tmp
+*.bak
+*.log
+
+# Redundant optimization and execution logs
+results/optimization_log.txt
+results/train_models_log.txt
+results/final_training_log.txt
+
+# Local inference outputs and detailed data exports
+results/inference_demo.csv
+results/outer_load3_diagnosis.csv
+results/final_test_predictions.csv
+
+# Notebook checkpoints
+.ipynb_checkpoints/

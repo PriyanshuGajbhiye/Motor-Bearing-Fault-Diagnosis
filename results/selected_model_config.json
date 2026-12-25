@@ -1,0 +1,17 @@
+{
+    "model": "Logistic Regression",
+    "feature_group": "Frequency Domain",
+    "features": [
+        "dominant_frequency",
+        "spectral_centroid",
+        "low_band_power_ratio",
+        "mid_band_power_ratio",
+        "high_band_power_ratio"
+    ],
+    "parameters": {
+        "classifier__C": 0.1
+    },
+    "validation_macro_f1": 1.0,
+    "worst_gain_macro_f1": 1.0,
+    "mean_gain_macro_f1": 1.0
+}

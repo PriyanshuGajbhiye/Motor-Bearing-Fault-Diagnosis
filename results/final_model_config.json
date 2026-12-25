@@ -1,0 +1,26 @@
+{
+    "model": "Linear SVM",
+    "feature_group": "Compact Invariant",
+    "features": [
+        "crest_factor",
+        "kurtosis",
+        "spectral_centroid",
+        "low_band_power_ratio",
+        "mid_band_power_ratio"
+    ],
+    "parameters": {
+        "classifier__C": 0.1
+    },
+    "cv_macro_f1": 1.0,
+    "validation_macro_f1": 1.0,
+    "worst_gain_macro_f1": 1.0,
+    "mean_gain_macro_f1": 1.0,
+    "selection_policy": [
+        "Highest clean validation macro F1",
+        "Highest worst-case gain macro F1",
+        "Highest mean gain macro F1",
+        "Fewest input features",
+        "Highest grouped cross-validation macro F1",
+        "Simpler classifier preference"
+    ]
+}

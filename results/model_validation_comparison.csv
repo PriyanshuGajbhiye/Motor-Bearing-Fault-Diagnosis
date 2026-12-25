@@ -1,0 +1,5 @@
+model,training_accuracy,validation_accuracy,validation_macro_precision,validation_macro_recall,validation_macro_f1,training_time_ms,validation_batch_time_ms,inference_ms_per_window
+Logistic Regression,1.0,1.0,1.0,1.0,1.0,70.10090001858771,0.9216500329785049,0.006144333553190033
+Linear SVM,1.0,1.0,1.0,1.0,1.0,4.727000021375716,0.958800024818629,0.006392000165457527
+RBF SVM,1.0,1.0,1.0,1.0,1.0,3.2196000684052706,1.1348999687470496,0.007565999791646997
+Random Forest,1.0,1.0,1.0,1.0,1.0,158.93090004101396,7.798300008289516,0.05198866672193011
