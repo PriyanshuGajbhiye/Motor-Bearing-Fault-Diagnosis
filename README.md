@@ -34,7 +34,7 @@ BearingSense provides an interactive interface for
 uploading MATLAB vibration recordings and visualizing
 their predicted bearing condition.
 
-![Application Dashboard](results/app_dashboard.png)
+![BearingSense Dashboard](docs/screenshots/app_dashboard.png)
 
 The application supports:
 
@@ -50,15 +50,15 @@ The application supports:
 
 ### Fault Detection
 
-![Fault Detection](results/app_fault_detection.png)
+![Outer Race Fault Detection](docs/screenshots/app_fault_detection.png)
 
 ### Frequency-Domain Analysis
 
-![Frequency Spectrum](results/app_frequency_spectrum.png)
+![Frequency Spectrum](docs/screenshots/app_frequency_spectrum.png)
 
 ### Window-wise Classification
 
-![Classification Timeline](results/app_classification_timeline.png)
+![Classification Timeline](docs/screenshots/app_classification_timeline.png)
 
 ## Key Results
 
